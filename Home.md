@@ -1,8 +1,8 @@
-*These instructions are for developers who'd like to contribute code to improve the Oppia platform. If you'd prefer to help out with other things, please see our [general contribution guidelines](https://github.com/oppia/oppia/wiki).*
+*These instructions are for developers who'd like to contribute code to improve the Code The Change platform.*
 
-Thanks for your interest in improving the Oppia platform! This page explains how to get set up, how to find something to work on, and how to make a code change. 
+Thanks for your interest in improving the Code The Change platform! This page explains how to get set up, how to find something to work on, and how to make a code change. 
 
-If you run into any problems along the way, please file an issue on our [issue tracker](https://github.com/oppia/oppia/issues), or get help by posting to the [developers' mailing list](https://groups.google.com/forum/#!forum/oppia-dev). There are also lots of helpful resources in the sidebar, check that out too! Also, if you'd like to get familiar with Oppia from a user's point of view, you can take a look at the [user documentation](http://oppia.github.io/).
+If you run into any problems along the way, please file an issue on our [issue tracker](https://github.com/codethechange/ams/issues).
 
 ## Setting things up
 
@@ -28,54 +28,19 @@ In general, it's easier to contribute to the Oppia codebase if you have some kno
 That said, we strongly recommend that you be open to learning new things. If you need to brush up on some of the technologies used in Oppia, here are some resources that may help:
 
 - Git and Github are used to make changes to the repository. So, it's good to know how to use them to do basic stuff like branching, merging, pull/push etc. [Here](https://github.com/oppia/oppia/wiki/Learning-Resources) is a page we've compiled that contains some links to useful learning materials.
-- AngularJS (v1) and Angular 8 are used for Oppia's frontend; we are currently in the process of migrating from the former to the latter. Most of our open issues are in the frontend and require at least some knowledge of HTML, AngularJS/Angular and CSS, so knowledge of frontend coding will serve you well if you'd like to contribute to Oppia over the longer term.
-  - A nice YouTube video tutorial for AngularJS can be found [here](https://www.youtube.com/watch?v=nO1ROKMjPqI&list=PLvZkOAgBYrsS_ugyamsNpCgLSmtIXZGiz) and you can check the official [tutorial](https://docs.angularjs.org/tutorial/index)/[guide](https://docs.angularjs.org/guide). For an outline of AngularJS, you can also take a look at this [short overview](https://egghead.io/articles/new-to-angularjs-start-learning-here) with pointers to other resources. 
+- Angular 8 are used for Oppia's frontend; we are currently in the process of migrating from the former to the latter. Most of our open issues are in the frontend and require at least some knowledge of HTML, Angular and CSS, so knowledge of frontend coding will serve you well if you'd like to contribute to Oppia over the longer term.
+
   - For Angular 8, consider checking out the official documentation [here](https://angular.io/docs), which also includes a [tutorial](https://angular.io/tutorial).
 - If you are new to HTML, some tutorials include [Mozilla's guide](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML) (which includes some practice assessments), as well as [this tutorial for beginners](http://htmldog.com/guides/html/beginner/).
-- We also have some backend (Python) projects available, but not as many, so we'd strongly recommend learning AngularJS if you have the opportunity and inclination -- otherwise, the range of projects you can take up will be more limited. That said, let us know at welcome@oppia.org if you'd like suggestions for non-frontend projects, and we'll do our best to help.
+- We also have some backend (Python) projects available, but not as many, so we'd strongly recommend learning Angular if you have the opportunity and inclination -- otherwise, the range of projects you can take up will be more limited.
 
-## Finding something to do...
-
-### ... as a new contributor
-
-Welcome! Please make sure to follow the [setup instructions](https://github.com/oppia/oppia/wiki/Contributing-code-to-Oppia#setting-things-up) above if you haven't already. After that, we'd **strongly recommend** tackling some part of one of the following starter issues:
-- [#4057](https://github.com/oppia/oppia/issues/4057) (frontend; Karma tests)
-- [#8668](https://github.com/oppia/oppia/issues/8668) (frontend; documenting the services)
-- [#6240](https://github.com/oppia/oppia/issues/6240) (writing end to end tests)
-- [#7176](https://github.com/oppia/oppia/issues/7176) (frontend; creating domain objects)
-- [#8015](https://github.com/oppia/oppia/issues/8015) (Refactoring frontend services)
-- [#8016](https://github.com/oppia/oppia/issues/8016) (Refactoring frontend services)
-- [#8472](https://github.com/oppia/oppia/issues/8472) (Migrating AngularJS files to Angular 8)
-- [#8423](https://github.com/oppia/oppia/issues/8423) (Writing backend lint checks)
-
-so that you can become familiar with the codebase and the development workflow. If you decide to do so, please go ahead and leave a comment saying which part of the issue you're taking, and submit a follow-up PR by following the [instructions below](Contributing-code-to-Oppia#instructions-for-making-a-code-change). You don't need to wait for approval to get started! 
 
 **Important Note**: Please make sure to read and follow the [PR instructions](Contributing-code-to-Oppia#instructions-for-making-a-code-change) carefully, otherwise your PR review may be delayed.
 
-### ... after completing two starter projects
-
-After you've completed parts of at least two different starter projects and successfully submitted PRs for them into develop, we'll add you as a collaborator on the Oppia repository. Please visit [this link](https://github.com/oppia/oppia/invitations) to accept the invitation to collaborate. We'll also get in touch to suggest suitable longer-term projects based on your interests, but please feel free to email us at admin@oppia.org if you don't receive the email!
-
-### ... as an existing contributor
-
-There are lots of options!
-
-- **Want easy projects?** Check out our [list of "good first issues"](https://github.com/oppia/oppia/labels/good%20first%20issue).
-- **Want projects that matter?** Check out our [list of high-priority issues](https://github.com/oppia/oppia/issues?q=is%3Aopen+is%3Aissue+label%3Aimportant).
-- **Want to practice debugging?** Check out our [list of issues needing debugging help](https://github.com/oppia/oppia/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3A%22needs%20debugging%22%20).
-- **Want to practice writing a design doc?** Check out the [list of issues requiring a design doc](https://github.com/oppia/oppia/labels/needs%20design%20doc). This is useful for learning how to write good "technical implementation" proposals.
-- **Want to join a team working on a larger effort?** See our [list of projects](https://github.com/oppia/oppia/projects).
-- **Want to lead a project?** Let us know by emailing admin@oppia.org. We may offer you the opportunity to do this once you've sent in several good PRs.
-- **Want help figuring out what to do?** Just ask us on [Gitter](https://gitter.im/oppia/oppia-chat), or send an email to admin@oppia.org. We'll try to help!
-
-If an issue hasn't got someone assigned to it, and there's no existing PR for the issue (you can check this by scanning the list of [existing PRs](https://github.com/oppia/oppia/pulls)), feel free to take it up by assigning yourself to it. You don't need to ask permission to do so. Also, if you need help or advice on an issue, you can contact the corresponding team lead, whose GitHub username you can find in the issue's grey label. You can also find a list of all Oppia teams on the [Projects page](https://github.com/oppia/oppia/projects), together with their respective team leads.
 
 ## Instructions for making a code change
 
 **Working on your first Pull Request?** *You can learn how from this free series: [How to Contribute to an Open Source Project on GitHub](https://egghead.io/series/how-to-contribute-to-an-open-source-project-on-github).*
-
-
-**Note:** If your change involves more than around 500 lines of code, we recommend first creating a short [design doc](https://github.com/oppia/oppia/wiki/Writing-design-docs) and sending it to the oppia-dev@googlegroups.com for feedback before writing any code. This helps avoid duplication of effort, and allows us to offer advice and suggestions on the implementation approach.
 
 To make code changes, please follow the following instructions carefully! Otherwise, your code review may be delayed.
 
@@ -166,54 +131,4 @@ To make code changes, please follow the following instructions carefully! Otherw
      ```
 
 8. **Celebrate.** Congratulations, you have contributed to Oppia!
-
-## Tips for making a good code change
-
-1. Make dependent (“stacked”) PRs to ensure smaller time between reviews and subsequent PRs. A large PR results in difficulty to review for the reviewer as well as difficulty in making changes according to a review for an author. So, it is better to create smaller PRs which deliver a single small goal. If you have any other code change dependent on a PR, it is better to stack it on the that PR and create a new PR instead of merging it in one PR.
-
-2. Try and follow test-driven development. This is the easiest way to make sure the code you wrote is working fine. Writing tests for the expected behaviour, and then writing code that will pass the tests is the basic idea. Refer our guides for writing good tests: [Backend Tests](https://github.com/oppia/oppia/wiki/Writing-backend-tests), [Frontend Tests](https://github.com/oppia/oppia/wiki/Frontend-test-best-practices), [End to end tests](https://github.com/oppia/oppia/wiki/End-to-End-Tests), [Tests for pylint extensions](https://github.com/oppia/oppia/wiki/Writing-Tests-For-Pylint).
-
-3. If you are making a contribution which involves change in some user interface or introduces a new feature, it is good to start with a design doc to avoid wasting efforts later. Follow our [guide]( https://github.com/oppia/oppia/wiki/Writing-design-docs) for writing design docs. 
-
-### Notes
-
-* Our central development branch is `develop`, which should be clean and ready for release at any time. All changes should be done in feature branches based off of `develop`.
-
-* If you face any issues while setting things up, or your PR build fails unexpectedly (please go through the logs of the PR build and try debugging the problem on your own first!), feel free to ping **@oppia/dev-workflow-team** for help.
-
-* To find the author of a particular change in a file, run this command:
-
-  ```
-  git blame file-name
-  ```
-  The output will show the latest commit SHA, author, date, and time of commit for each line.
-
-  To confine the search of an author between particular lines in a file, you can use:
-
-  ```
-  git blame -L 40,60 file-name
-  ```
-  The output will then show lines 40 to 60 of the particular file.
-
-  For more `git blame` options, you can visit the [git blame documentation](https://git-scm.com/docs/git-blame).
-
-* If your PR includes changing the location of the file, if you simply move the file by cut and paste method, then the git will track it as a new file. So to prevent this, use:
-  ```
-  git mv old_file_path new_file_path
-  ```
-  By using this command git will detect the file as a renamed file.
-
-* **Important** PRs marked with the “critical” label need to be tested in the backup server before being merged. For this, one of the release coordinators (with access to deploy) should checkout a new branch from develop, merge the branch from the PR into the new branch, and initiate deployment to the backup server from this branch. The PR author should give specific testing instructions for the changes (like which job to run, what the expected output is, etc) and the coordinator should verify the same. Once successfully tested, the PR should be merged into develop. This is to prevent cases like exploration migrations which can result in data corruption (as it will auto-migrate) if the migration isn’t safe. The "critical" label needs to be applied on PRs that change data validation checks, and other possibly critical changes which could affect production data. 
-
-
-## Communication channels
-
-### Mailing lists
-
-We have several mailing lists in the form of Google Groups that you can join:
-  * [oppia-announce](https://groups.google.com/forum/#!forum/oppia-announce) is for announcements of new releases or blog posts.
-  * [oppia-dev](https://groups.google.com/forum/#!forum/oppia-dev) is the main mailing list for communication between developers, and for technical questions.
-  * [oppia-dev-workflow](https://groups.google.com/forum/#!forum/oppia-dev-workflow-team) is the mailing list for communication between Dev Workflow Team, and for workflow issues faced by the contributor.
-
-We also have a developer chat room [here](https://gitter.im/oppia/oppia-chat). Feel free to drop in and say hi!
 
