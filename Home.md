@@ -2,41 +2,7 @@
 
 Thanks for your interest in improving the Code The Change platform! This page explains how to get set up, how to find something to work on, and how to make a code change. 
 
-If you run into any problems along the way, please file an issue on our [issue tracker](https://github.com/codethechange/ams/issues).
-
-## Setting things up
-
-1. Please sign the CLA so that we can accept your contributions. If you're contributing as an individual, use the [individual CLA](https://goo.gl/forms/AttNH80OV0). If your company owns the copyright to your contributions, a company representative should sign the [corporate CLA](https://goo.gl/forms/xDq9gK3Zcv).
-1. Fill in the [Oppia contributor survey](https://goo.gl/forms/otv30JV3Ihv0dT3C3) to let us know what your interests are. (You can always change your responses later.)
-1. Install Oppia, following the appropriate installation instructions for your OS -- [Linux](https://github.com/oppia/oppia/wiki/Installing-Oppia-%28Linux%29), [Mac OS](https://github.com/oppia/oppia/wiki/Installing-Oppia-%28Mac-OS%29), [Windows](https://github.com/oppia/oppia/wiki/Installing-Oppia-%28Windows%29). If you run into any issues, please check out the [troubleshooting instructions](https://github.com/oppia/oppia/wiki/Troubleshooting).
-1. Update your GitHub settings:
-   * [Set up 2FA](https://help.github.com/articles/securing-your-account-with-two-factor-authentication-2fa/) on your GitHub account. **This is important to prevent people from impersonating you.**
-       * You might need to create a [personal access token](https://help.github.com/articles/creating-a-personal-access-token-for-the-command-line/) so that you can log in from the command line.
-   * Go to your [Notifications page](https://github.com/settings/notifications), and configure it according to your preferences.
-   * (Optional) Consider setting up [automatic auth](https://help.github.com/articles/caching-your-github-password-in-git/) so you don't have to type in a username and password each time you commit a change.
-   * (Optional) If you want to keep track of everything that happens on the Oppia repository, go to the [Oppia repo](https://github.com/oppia/oppia), and click 'Watch' at the top right. Be warned, though -- this might end up sending you a lot of email! The important thing is to ensure you notice when someone replies to a conversation you're part of, so please configure your notification settings accordingly.
-1. If you use [Sublime Text](http://www.sublimetext.com/), consider installing the SublimeLinter, [SublimeLinter-jscs](https://github.com/SublimeLinter/SublimeLinter-jscs) and [SublimeLinter-pylint](https://github.com/SublimeLinter/SublimeLinter-pylint) plugins, following the instructions on their respective pages.
-1. On your browser, consider [pinning](https://support.mozilla.org/en-US/kb/pinned-tabs-keep-favorite-websites-open) both this wiki page (for easy reference later) and the [Gitter tab](https://gitter.im/oppia/oppia-chat) (so that you can keep abreast of new activity). To pin a tab, just right-click the tab you want to pin, and select "Pin Tab".
-1. Familiarize yourself with the resources linked to from the sidebar of this page, especially the [overview of the codebase](https://github.com/oppia/oppia/wiki/Overview-of-the-Oppia-codebase), the [coding style guide](https://github.com/oppia/oppia/wiki/Coding-style-guide), and our [Frequently Asked Questions](https://github.com/oppia/oppia/wiki/Frequently-Asked-Questions). You don't have to read all the other stuff right now, but it's a good idea to be aware of what's available, so that you can refer to it later if needed.
-1. Join the [oppia-dev@](https://groups.google.com/forum/#!forum/oppia-dev) mailing list, and say hi on the [gitter](https://gitter.im/oppia/oppia-chat) chat channel!
-1. Take up your first starter project! You can find more details in the next section.
-
-## Developing your skills
-
-In general, it's easier to contribute to the Oppia codebase if you have some knowledge of git, as well as at least one of Python or AngularJS/Angular. You don't need to know all of this before you start, though! Many of our contributors have picked these skills up concurrently while tackling their first issues.
-
-That said, we strongly recommend that you be open to learning new things. If you need to brush up on some of the technologies used in Oppia, here are some resources that may help:
-
-- Git and Github are used to make changes to the repository. So, it's good to know how to use them to do basic stuff like branching, merging, pull/push etc. [Here](https://github.com/oppia/oppia/wiki/Learning-Resources) is a page we've compiled that contains some links to useful learning materials.
-- Angular 8 are used for Oppia's frontend; we are currently in the process of migrating from the former to the latter. Most of our open issues are in the frontend and require at least some knowledge of HTML, Angular and CSS, so knowledge of frontend coding will serve you well if you'd like to contribute to Oppia over the longer term.
-
-  - For Angular 8, consider checking out the official documentation [here](https://angular.io/docs), which also includes a [tutorial](https://angular.io/tutorial).
-- If you are new to HTML, some tutorials include [Mozilla's guide](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML) (which includes some practice assessments), as well as [this tutorial for beginners](http://htmldog.com/guides/html/beginner/).
-- We also have some backend (Python) projects available, but not as many, so we'd strongly recommend learning Angular if you have the opportunity and inclination -- otherwise, the range of projects you can take up will be more limited.
-
-
-**Important Note**: Please make sure to read and follow the [PR instructions](Contributing-code-to-Oppia#instructions-for-making-a-code-change) carefully, otherwise your PR review may be delayed.
-
+If you run into any problems along the way, please file an issue on our [issue tracker](https://github.com/codethechange-niec/ams/issues).
 
 ## Instructions for making a code change
 
@@ -57,10 +23,6 @@ To make code changes, please follow the following instructions carefully! Otherw
 
 2. **Make commit(s) locally to your feature branch.** Each commit should be self-contained and have a descriptive commit message that helps other developers understand why the changes were made. However, **do not write "Fix #ISSUE_NUMBER"** (e.g. Fix #99999) in your commit messages, as this will cause Github to close the original issue automatically. You can rename your commit messages using `git commit --amend`.
 
-    * Before making the commit, do some sanity-checks:
-       * Ensure that your code follows [the style rules](https://github.com/oppia/oppia/wiki/Coding-style-guide).
-       * Start up a local instance of Oppia and do some manual testing in order to check that you haven't broken anything!
-
     * To actually make the commit, run:
 
         ```
@@ -72,11 +34,9 @@ To make code changes, please follow the following instructions carefully! Otherw
 
     * **Before pushing**, make sure to check the following things, otherwise you will incur delays with the review process or the automated checks:
 
-       * Do some manual testing on your local instance of Oppia to check that you haven't broken anything. You can do this by running `python -m scripts.start`. **This is important, in order to avoid breakages. Don't rely on the automated tests alone.**
-
        * Use a tool like `git diff` or `meld` to check that the changes you've made are exactly what you want them to be, and that you haven't left in anything spurious.
 
-       * Ensure that your code is fully covered by automated tests. (For more info, see the wiki pages on writing tests in the sidebar menu.)
+       * Ensure that your code is fully covered by automated tests.
 
     * When you're ready to push, run:
 
@@ -87,12 +47,11 @@ To make code changes, please follow the following instructions carefully! Otherw
       **Make sure to do this from the command line** (and not GitHub's Desktop client), since this also runs some important presubmit checks before your code gets uploaded to GitHub. If any of these checks fail, read the failure messages and fix the issues by making a new commit (see step 3), then **repeat the previous instructions** to retry the push. **Do not bypass these checks, since doing so will lead to delays in the review process.**
 
 4. **When your feature is ready to merge, create a pull request.**
-    * Go to your fork on GitHub, select your branch from the dropdown menu, and click "pull request". Ensure that the 'base' repository is the main oppia repo and that the 'base' branch is 'master'. 
+    * Go to your fork on GitHub, select your branch from the dropdown menu, and click "pull request". Ensure that the 'base' repository is the main ams repo and that the 'base' branch is 'master'. 
     * Following the guidance in the PR checklist, add a descriptive title explaining the purpose of the PR (e.g. "Fix issue #bugnum: add a warning when the user leaves a page in the middle of an exploration."). 
     * Fill out the rest of the PR checklist.
     * Click "Create pull request", then **immediately** check the "Files changed" tab on your PR on GitHub and read it carefully to make sure that the changes are correct (e.g., no missing newlines at the ends of files; no files left out by mistake). This is a good way to catch obvious errors that would otherwise lead to delays in the review process. If you find an error, you can either make additional commits to the same PR to fix it, or close the PR and submit a new one.
     * Request a review from the issue's "owner" (which can be found in a label on the issue) **and** also set them as the PR assignee. Make sure to assign a reviewer explicitly in both the Reviewers and Assignees fields. Also, leave a top-level comment on your PR saying "@{{reviewer}} PTAL", where {{reviewer}} is the GitHub username of your reviewer. ("PTAL" means "Please take a look".)
-    * After a while, check your PR to see whether the Travis checks have passed. If not, follow the instructions at "[If your build fails...](https://github.com/oppia/oppia/wiki/If-your-build-fails)".
     * Then, wait for your code to get reviewed! 
        * While you're waiting, it's totally fine to start work on a new PR if you like. Just make sure to **checkout the master branch** and sync to HEAD before you check out a new branch, so that each of your feature branches is based off the main trunk.
 
@@ -120,7 +79,7 @@ To make code changes, please follow the following instructions carefully! Otherw
        * **Important:** Make sure you've posted responses to **all** the review comments from the reviewer(s).
        * **Important:** In the conversation thread, **write a top-level comment** explicitly asking the reviewer(s) to take another look ("@XXX PTAL"), and assign them to the PR.
 
-6. **Make sure all CI checks pass.** While waiting to get LGTM from reviewers, make sure that all the CI checks (Travis, CircleCI, etc.) pass, since otherwise you won't be able to merge your PR. (See "[If your build fails...](https://github.com/oppia/oppia/wiki/If-your-build-fails)" for some suggestions on what to do if you run into issues.) 
+6. **Make sure all CI checks pass.** While waiting to get LGTM from reviewers, make sure that all the CI checks (Travis, CircleCI, etc.) pass, since otherwise you won't be able to merge your PR.
     * If all reviewers have given LGTM but you're still waiting for the CI checks to pass, make sure you're assigned to the PR, so that you can merge it once the CI checks are complete.
 
 7. **Tidy up!** After the PR status has changed to "Merged", delete the feature branch from both your local clone and the GitHub repository:
@@ -130,5 +89,5 @@ To make code changes, please follow the following instructions carefully! Otherw
        git push origin --delete new-branch-name
      ```
 
-8. **Celebrate.** Congratulations, you have contributed to Oppia!
+8. **Celebrate.** Congratulations, you have contributed to Code The Change!
 
